@@ -6,7 +6,14 @@
 https://raw.githubusercontent.com/Twcat0503/te.ime-plugins/main/catalog.ini
 ```
 
-目前目錄裡還沒有外掛。跨裝置同步（`te-sync`）與範例資料包會在 te.ime 下一版發佈、release 附上外掛的 `.zip` 之後登錄。
+目前收錄：
+
+| id | 名稱 | 版本 | 種類 | 平台 |
+| --- | --- | --- | --- | --- |
+| `sync` | 跨裝置同步（`te-sync`） | 0.1.0-beta.7 | 獨立程式 | windows-x64、linux-x64、macos-arm64 |
+| `example-pack` | 資料包範例 | 1.0.0 | 資料包 | 全部 |
+
+兩者都來自 te.ime 的 [v0.1.0-beta.7](https://github.com/Twcat0503/te.ime/releases/tag/v0.1.0-beta.7) release。從設定視窗的目錄安裝需要 te.ime 0.1.0-beta.7 以上（舊版沒有 `te-plugin`）。
 
 ## 這個 repo 放什麼
 
