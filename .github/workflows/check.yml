@@ -1,0 +1,36 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  # Release assets can disappear or be replaced after they were listed.
+  schedule:
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  catalog:
+    name: catalog / descriptors, te-plugin and archives
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      # The format and archive rules live in te.ime, so the catalog is checked against its main branch.
+      - uses: actions/checkout@v5
+        with:
+          repository: Twcat0503/te.ime
+          path: te.ime
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: te.ime
+      - name: Build te-plugin
+        working-directory: te.ime
+        run: cargo build --release --locked -p te-plugin
+      - run: python3 scripts/catalog.py --te-ime te.ime check --te-plugin te.ime/target/release/te-plugin

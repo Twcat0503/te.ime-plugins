@@ -1,0 +1,5 @@
+# Machine-specific notes (AGENTS.local.md, CLAUDE.local.md)
+*.local.md
+# te.ime checkout used by scripts/catalog.py and CI
+/te.ime/
+__pycache__/
