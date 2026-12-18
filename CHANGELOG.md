@@ -2,6 +2,11 @@
 
 Changes to the te.ime official plugin catalog. Each push to `main` is live for every user, so entries are dated rather than versioned.
 
+## 2026-12-18
+
+- Update `sync` to te-sync 0.1.0-beta.8 from the te.ime v0.1.0-beta.8 release. It fixes automatic sync on Windows, which could not be turned on without administrator rights. SHA-256 values come from the release's `SHA256SUMS` and match the asset digests. `example-pack` stays on the v0.1.0-beta.7 file, which is identical to the one attached to beta.8.
+- Match the `sync` description to the plugin's own `plugin.ini`, and use the plugin kind names of the te.ime interface (「資料包」, 「程式」) in the README.
+
 ## 2026-12-17
 
 - List `sync` (te-sync 0.1.0-beta.7 for windows-x64, linux-x64 and macos-arm64) and `example-pack` 1.0.0, from the te.ime v0.1.0-beta.7 release. SHA-256 values come from the release's `SHA256SUMS` and match the asset digests.

@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | `name` | 是 | 顯示名稱 |
 | `version` | 是 | 版本，和 `.zip` 裡 `plugin.ini` 的 `version` 相同；設定視窗依 SemVer 判斷可不可以更新 |
-| `kind` | 是 | `data`（資料包）或 `program`（獨立程式） |
+| `kind` | 是 | `data`（資料包）或 `program`（程式） |
 | `trust` | 是 | `official` 或 `verified`（見[根目錄的說明](../README.md#信任等級)） |
 | `license` | 是 | SPDX 授權代號，限允許清單，和 `.zip` 裡 `plugin.ini` 的 `license` 相同 |
 | `author` | 否 | 作者 |

@@ -1,6 +1,6 @@
 # te.ime 外掛目錄
 
-[te.ime](https://github.com/Twcat0503/te.ime) 的官方外掛目錄。te.ime 設定視窗「外掛」分頁的「瀏覽官方與已驗證外掛…」與 `te-plugin catalog` 讀的就是這裡的 [`catalog.ini`](catalog.ini)：
+[te.ime](https://github.com/Twcat0503/te.ime) 的官方外掛目錄。te.ime 設定視窗「外掛」分頁的「外掛目錄…」（beta.7 叫「瀏覽官方與已驗證外掛…」）與 `te-plugin catalog` 讀的就是這裡的 [`catalog.ini`](catalog.ini)：
 
 ```text
 https://raw.githubusercontent.com/Twcat0503/te.ime-plugins/main/catalog.ini
@@ -10,10 +10,10 @@ https://raw.githubusercontent.com/Twcat0503/te.ime-plugins/main/catalog.ini
 
 | id | 名稱 | 版本 | 種類 | 平台 |
 | --- | --- | --- | --- | --- |
-| `sync` | 跨裝置同步（`te-sync`） | 0.1.0-beta.7 | 獨立程式 | windows-x64、linux-x64、macos-arm64 |
+| `sync` | 跨裝置同步（`te-sync`） | 0.1.0-beta.8 | 程式 | windows-x64、linux-x64、macos-arm64 |
 | `example-pack` | 資料包範例 | 1.0.0 | 資料包 | 全部 |
 
-兩者都來自 te.ime 的 [v0.1.0-beta.7](https://github.com/Twcat0503/te.ime/releases/tag/v0.1.0-beta.7) release。從設定視窗的目錄安裝需要 te.ime 0.1.0-beta.7 以上（舊版沒有 `te-plugin`）。
+`sync` 來自 te.ime 的 [v0.1.0-beta.8](https://github.com/Twcat0503/te.ime/releases/tag/v0.1.0-beta.8) release，`example-pack` 來自 [v0.1.0-beta.7](https://github.com/Twcat0503/te.ime/releases/tag/v0.1.0-beta.7)（beta.8 附的是同一個檔案）。從設定視窗的目錄安裝需要 te.ime 0.1.0-beta.7 以上（舊版沒有 `te-plugin`）。
 
 ## 這個 repo 放什麼
 
