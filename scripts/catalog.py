@@ -38,6 +38,8 @@ MAX_DOWNLOAD = 96 * 1024 * 1024
 TIMEOUT_S = 60
 ZHUYIN_SYLLABLE_RE = re.compile(r"^˙?[ㄅ-ㄩ]+[ˊˇˋ˙]?$")
 ENGLISH_WORD_RE = re.compile(r"^[A-Za-z][A-Za-z']{0,63}$")
+# Developer abbreviations such as GPT4 or 2FA (te.ime ADR-0047): letters and digits, both present.
+ABBREVIATION_RE = re.compile(r"^(?=.*[A-Za-z])(?=.*[0-9])[A-Za-z0-9]{2,64}$")
 MAX_PHRASE_CHARS = 32
 MAX_PHRASE_SYLLABLES = 16
 
@@ -125,8 +127,8 @@ def check_english(text: str, where: str) -> None:
         line = raw.strip()
         if not line or line.startswith("#"):
             continue
-        if not ENGLISH_WORD_RE.match(line):
-            raise ValueError(f"{where}:{line_no}: expected one word of letters and apostrophes, at most 64 characters")
+        if not ENGLISH_WORD_RE.match(line) and not ABBREVIATION_RE.match(line):
+            raise ValueError(f"{where}:{line_no}: expected one word of letters and apostrophes, or of letters and digits, at most 64 characters")
 
 
 def check_archive(pkg: ModuleType, plugin_id: str, kv: dict[str, str], target: str, path: Path) -> None:
