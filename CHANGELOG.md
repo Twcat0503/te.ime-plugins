@@ -2,6 +2,11 @@
 
 Changes to the te.ime official plugin catalog. Each push to `main` is live for every user, so entries are dated rather than versioned.
 
+## 2026-12-25
+
+- Update `sync` to te-sync 0.1.0-beta.13 from the te.ime v0.1.0-beta.13 release. A device that joins a group keeps the custom words its user wrote and merges them with the group's, a connection reset by a hub over `http://` is tried once more, and the Windows program no longer needs the Visual C++ Redistributable. On the command line, `te-sync setup` refuses to replace an existing setup without `--replace`. The format of the synced files is unchanged, so devices can be updated one at a time.
+- SHA-256 values come from the release's `SHA256SUMS` and match the asset digests. `dev-terms` and `example-pack` stay on their files: the ones attached to beta.13 have the same version and words, and differ only in `NOTICE`.
+
 ## 2026-12-22
 
 - Update `sync` to te-sync 0.1.0-beta.10 from the te.ime v0.1.0-beta.10 release. It says what to check when the hub cannot be reached, tells an address that is no hub apart without sending the key, and starts automatic sync on Windows as soon as it is turned on. The README links the guide to hosting a hub.

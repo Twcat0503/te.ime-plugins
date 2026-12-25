@@ -10,11 +10,11 @@ https://raw.githubusercontent.com/Twcat0503/te.ime-plugins/main/catalog.ini
 
 | id | 名稱 | 版本 | 種類 | 平台 |
 | --- | --- | --- | --- | --- |
-| `sync` | 跨裝置同步（`te-sync`） | 0.1.0-beta.10 | 程式 | windows-x64、linux-x64、macos-arm64 |
+| `sync` | 跨裝置同步（`te-sync`） | 0.1.0-beta.13 | 程式 | windows-x64、linux-x64、macos-arm64 |
 | `dev-terms` | 開發者縮寫 | 1.0.0 | 資料包 | 全部 |
 | `example-pack` | 資料包範例 | 1.0.0 | 資料包 | 全部 |
 
-`sync` 與 `dev-terms` 來自 te.ime 的 [v0.1.0-beta.10](https://github.com/Twcat0503/te.ime/releases/tag/v0.1.0-beta.10) release，`example-pack` 來自 [v0.1.0-beta.7](https://github.com/Twcat0503/te.ime/releases/tag/v0.1.0-beta.7)。`dev-terms` 需要 te.ime 0.1.0-beta.10 以上才有作用：舊版可以安裝，但會略過含數字的詞。從設定視窗的目錄安裝需要 te.ime 0.1.0-beta.7 以上（舊版沒有 `te-plugin`）。
+`sync` 來自 te.ime 的 [v0.1.0-beta.13](https://github.com/Twcat0503/te.ime/releases/tag/v0.1.0-beta.13) release，`dev-terms` 來自 [v0.1.0-beta.10](https://github.com/Twcat0503/te.ime/releases/tag/v0.1.0-beta.10)，`example-pack` 來自 [v0.1.0-beta.7](https://github.com/Twcat0503/te.ime/releases/tag/v0.1.0-beta.7)。`dev-terms` 需要 te.ime 0.1.0-beta.10 以上才有作用：舊版可以安裝，但會略過含數字的詞。從設定視窗的目錄安裝需要 te.ime 0.1.0-beta.7 以上（舊版沒有 `te-plugin`）。
 
 ## 這個 repo 放什麼
 
